@@ -1,0 +1,30 @@
+[
+  {
+    "label": "Beginner Guide",
+    "slugs": ["beginners-guide", "tips-and-tricks", "walkthrough", "resources-and-breakables", "strategy"]
+  },
+  {
+    "label": "Progression",
+    "slugs": ["weapons-and-gear", "safe-haven", "boss-fight", "artifacts", "daily-missions"]
+  },
+  {
+    "label": "Modes",
+    "slugs": ["camp-defense", "boss-arena"]
+  },
+  {
+    "label": "Economy",
+    "slugs": ["pay-to-win", "ps5-editions"]
+  },
+  {
+    "label": "Platforms",
+    "slugs": ["console-vs-mobile", "switch-version", "xbox-achievements", "mobile-version", "trophies"]
+  },
+  {
+    "label": "Updates",
+    "slugs": ["update-history"]
+  },
+  {
+    "label": "FAQ",
+    "slugs": ["faq"]
+  }
+]

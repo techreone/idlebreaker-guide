@@ -1,0 +1,14 @@
+{
+  "slug": "idle-breaker",
+  "name": "Idle Breaker",
+  "description": "Idle Breaker guides for breaking, looting and surviving: beginner tips, resource routes, gear priorities, Safe Haven, Camp Defense and Boss Arena.",
+  "about": "Idle Breaker is a free-to-play zombie survival game with idle progression from Estoty, published on consoles and PC by QubicGames. You smash scenery for materials, upgrade your Breaker Tool and gear, rebuild the Safe Haven, and defend it in Camp Defense. This hub collects practical, source-checked guides for the console, PC and mobile versions.",
+  "categories": [
+    {
+      "slug": "posts",
+      "name": "Guides",
+      "description": "Long-form Idle Breaker guides — progression, modes, economy and platform differences"
+    }
+  ],
+  "icon": "/images/site/mark-256.webp"
+}

@@ -31,7 +31,7 @@ export const ADSTERRA_HEADER_728_KEY = '6d993f1bc7226b5af8ed7b67ba235872'
 export const ADSTERRA_SIDEBAR_160_KEY = '31bdcd725be6d85395c19ebdd315f12e'
 
 /** 广告总闸：新站必须 false（埋好不展示）。GSC/Bing 累计点击 ≥50 后由 _fleet/ads_open.py 翻 true；建站会话不得擅自打开。 */
-export const ADS_LIVE = false
+export const ADS_LIVE = true
 
 /** 各广告位是否已配置（组件层唯一判断入口，不要各自另写 includes 逻辑） */
 /** 2026-11-20 全站广告实验：只开 SocialBar + NativeBanner，其余全部关闭 */
